@@ -124,6 +124,27 @@ All colours are OKLCH. The greys have zero (or near-zero) chroma, which keeps th
 To change the accent, edit the `--s24-cyan-*` values at the top of both CSS files and the `--cyan-*` values in
 `newtab/newtab.css`.
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org)
+
+GitHub Actions builds `Cyan-Mono-Setup.exe` from this repository ([installer.yml](.github/workflows/installer.yml))
+and sends it to SignPath for signing. Each signing request is approved by hand.
+
+- Committers and reviewers: [dukez7](https://github.com/dukez7)
+- Approvers: [dukez7](https://github.com/dukez7)
+
+### Privacy
+
+This program will not transfer any information to other networked systems unless specifically requested by the user
+or the person installing or operating it.
+
+When you click **install**, the installer downloads IBM Plex Mono from the
+[Google Fonts repository](https://github.com/google/fonts) and the new tab add-on from this repository's latest
+release. Both downloads come from GitHub, under the
+[GitHub privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+Uninstalling downloads nothing.
+
 ## Support
 
 If you like the theme, you can buy me a coffee on [Ko-fi](https://ko-fi.com/dukez7).
