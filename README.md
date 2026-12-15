@@ -4,6 +4,7 @@
 
 [![Release](https://img.shields.io/github/v/release/dukez7/cyan-mono-tui-new-tab)](https://github.com/dukez7/cyan-mono-tui-new-tab/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/dukez7/cyan-mono-tui-new-tab/total)](https://github.com/dukez7/cyan-mono-tui-new-tab/releases)
+[![Firefox Add-ons](https://img.shields.io/amo/v/cyan-mono-tui-new-tab?label=Firefox%20Add-ons)](https://addons.mozilla.org/en-US/firefox/addon/cyan-mono-tui-new-tab/)
 [![Firefox](https://img.shields.io/badge/Firefox-162-FF7139?logo=firefoxbrowser&logoColor=white)](https://www.mozilla.org/firefox/)
 [![License](https://img.shields.io/github/license/dukez7/cyan-mono-tui-new-tab)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/dukez7)
@@ -19,7 +20,7 @@ It has three parts. You can install any of them on its own.
 |---|---|---|
 | Browser UI | Tabs, toolbars, URL bar, menus, popups, sidebar, Library window | `chrome/userChrome.css` |
 | Internal pages | Settings, Add-ons, Firefox View, `about:config`, Downloads, Passwords, Profiles, error and crashed-tab pages, and most other `about:` pages | `chrome/userContent.css` |
-| New tab page | Replaces the new tab page and the home page with search, top sites and bookmarks | `newtab/` (signed `.xpi` in Releases) |
+| New tab page | Replaces the new tab page and the home page with search, top sites and bookmarks | `newtab/` (on [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/cyan-mono-tui-new-tab/)) |
 
 ![New tab](screenshots/newtab.png)
 
@@ -88,12 +89,11 @@ Firefox reads these files only at startup, so restart it after every change to t
 
 #### 3. New tab page
 
-1. Download the `.xpi` file from the [latest release](../../releases/latest).
-2. Drag it into a Firefox window and click **Add**.
-3. Firefox asks whether to keep the new tab page and the home page it changed. Click **Keep Changes** both times.
+1. Open [Cyan Mono - TUI new tab](https://addons.mozilla.org/en-US/firefox/addon/cyan-mono-tui-new-tab/) on Firefox Add-ons and click **Add to Firefox**, then **Add**.
+2. Firefox asks whether to keep the new tab page and the home page it changed. Click **Keep Changes** both times.
 
-The add-on is signed by Mozilla, so it installs on regular Firefox. It does not update itself; download the new `.xpi`
-when there is a new release.
+Firefox updates the add-on from Firefox Add-ons. Each [release](../../releases/latest) also has the same signed `.xpi`:
+drag it into a Firefox window to install it without the store.
 
 ## Uninstall
 
